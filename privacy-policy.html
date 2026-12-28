@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Labpur Connect</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">Labpur Connect</a>
+      <nav class="nav" aria-label="Legal navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a href="./terms-of-use.html">Terms of Use</a>
+        <a href="./account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>Privacy Policy — Labpur Connect</h1>
+      <p class="meta">Last updated: December 27, 2026 | Package ID: <code>com.souvikmondal.labpurconnect</code></p>
+
+      <h2>1. App and Developer Identification</h2>
+      <p>App Name: Labpur Connect<br />Developer Display Name: Souvik Mondal<br />Associated Community Page: Labpur Nagarik Unnayan Samiti<br />Postal Address: Chhotogoga, Labpur, Birbhum, West Bengal, India - 731303<br />Privacy Contact Email: <a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a></p>
+
+      <h2>2. Information Collected</h2>
+      <p>Labpur Connect does not include advertising SDKs, third-party analytics SDKs, or automated crash-reporting SDKs. Information processed includes:</p>
+      <ul>
+        <li><strong>Authentication data:</strong> Email address, credentials, timestamps, and session tokens managed by Supabase Auth.</li>
+        <li><strong>Profile data:</strong> Full name, phone number, location text (default: Labpur, Birbhum), and optional avatar URL stored in <code>public.profiles</code>.</li>
+        <li><strong>User-submitted content:</strong> Business listing submissions (name, category, description, address, phone/WhatsApp, opening hours, and submitting user ID).</li>
+        <li><strong>Favourites:</strong> Saved item references stored per authenticated user in <code>public.favourites</code>.</li>
+        <li><strong>Staff role assignments:</strong> Stored in <code>public.user_roles</code> for authorized staff accounts only.</li>
+      </ul>
+
+      <h2>3. Local Device Storage</h2>
+      <ul>
+        <li>Appearance preference (Device Default, Light, or Dark).</li>
+        <li>Recent unified search queries (up to 6 items, clearable in app).</li>
+        <li>SHA-256 hash fingerprints of consumed password recovery links (no raw tokens or URLs stored).</li>
+        <li>Supabase authentication session tokens via AsyncStorage.</li>
+      </ul>
+
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone / Record Audio (<code>RECORD_AUDIO</code>):</strong> Used solely for optional voice search via <code>expo-speech-recognition</code>.</li>
+        <li><strong>Location:</strong> Labpur Connect does <strong>not</strong> currently request or collect GPS or background device location permissions.</li>
+      </ul>
+
+      <h2>5. Third-Party Services</h2>
+      <ul>
+        <li><strong>Supabase:</strong> Cloud authentication and PostgreSQL database storage with Row Level Security (RLS) and HTTPS/TLS transport.</li>
+        <li><strong>Loko Train API (<code>lokox.devh.in</code>):</strong> Receives only the train number and journey start date to retrieve timetable and live status information. No user ID, email, phone number, or location is sent.</li>
+        <li><strong>External Links:</strong> Phone calls, emails, WhatsApp support, and Facebook links open external apps governed by their own policies.</li>
+      </ul>
+
+      <h2>6. Security &amp; Retention</h2>
+      <p>Labpur Connect uses Supabase Authentication, PostgreSQL RLS, least-privilege role separation, and HTTPS transport. This policy does not claim end-to-end encryption. Data is retained until updated or removed by an authorized administrator or through a future automated deletion workflow.</p>
+
+      <h2>7. Account and Data Deletion</h2>
+      <p>Labpur Connect includes an in-app <strong>Delete Account</strong> option under <em>Profile → Account</em> that verifies your JWT and current password server-side via a Supabase Edge Function before deleting your account, profile, favourites, and eligible non-protected role assignment (requires backend migration <code>0013</code> and Edge Function deployment to activate in Production). Shared community directory listings are preserved with ownership references set to <code>NULL</code>. Super Admin and the last required Admin account cannot be deleted.</p>
+      <p>For external deletion instructions or manual requests, see our <a href="./account-deletion.html">Account Deletion page</a> or email <a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a>.</p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>Labpur Connect is not specifically directed to children under 13. Parents or guardians may contact <a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a> regarding any concerns.</p>
+
+      <h2>9. Contact</h2>
+      <p>Email: <a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a><br />Address: Chhotogoga, Labpur, Birbhum, West Bengal, India - 731303</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © 2026 Labpur Connect · <a href="./index.html">Home</a> · <a href="./terms-of-use.html">Terms of Use</a> · <a href="./account-deletion.html">Account Deletion</a>
+  </footer>
+</body>
+</html>

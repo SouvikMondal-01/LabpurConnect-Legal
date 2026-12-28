@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion — Labpur Connect</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">Labpur Connect</a>
+      <nav class="nav" aria-label="Legal navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-use.html">Terms of Use</a>
+        <a href="./account-deletion.html" aria-current="page">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>Account Deletion — Labpur Connect</h1>
+      <p class="meta">Last updated: December 27, 2026 | Package ID: <code>com.souvikmondal.labpurconnect</code></p>
+      <p class="notice"><strong>In-App Deletion Available (Pending Backend Activation):</strong> Labpur Connect includes a secure <em>Delete Account</em> flow under <strong>Profile → Account</strong>. It requires your current password and typing <code>DELETE</code> to confirm, verified server-side via a Supabase Edge Function. It becomes active once Migration <code>0013_account_deletion_safeguards.sql</code> and the <code>delete-account</code> Edge Function are deployed in Production.</p>
+
+      <h2>Option 1: Delete Inside the App</h2>
+      <ol>
+        <li>Sign in to Labpur Connect with the account you want to delete.</li>
+        <li>Open the <strong>Profile</strong> tab.</li>
+        <li>Under <strong>Account</strong>, tap <strong>Delete Account</strong>.</li>
+        <li>Enter your <strong>current password</strong> to verify your identity.</li>
+        <li>Type <strong>DELETE</strong> (all caps) and tap <strong>Permanently Delete Account</strong>.</li>
+      </ol>
+
+      <h2>Option 2: Request Deletion by Email</h2>
+      <p>If you cannot access the app, email <strong><a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a></strong> from the email address registered with your Labpur Connect account with the subject line <em>"Account Deletion Request — Labpur Connect"</em>. Include your registered email address so ownership can be verified before processing.</p>
+
+      <h2>What Is Deleted vs. Preserved</h2>
+      <ul>
+        <li><strong>Permanently Deleted:</strong> Your Supabase Auth account, <code>public.profiles</code> record (cascaded), personal <code>public.favourites</code>, and eligible non-protected staff role assignment.</li>
+        <li><strong>Preserved / Unlinked:</strong> Shared community listings (<code>businesses</code>, <code>transport_providers</code>, <code>government_directory</code>, <code>healthcare_directory</code>, and other users' <code>user_roles.granted_by</code> references) are preserved with the user reference set to <code>NULL</code> via foreign key rules. Trains, buses, emergency, and education records are unaffected.</li>
+        <li><strong>Local Device Data:</strong> Recent searches are cleared upon deletion; signing out or uninstalling removes remaining AsyncStorage preferences.</li>
+      </ul>
+
+      <h2>Security &amp; Role Protections</h2>
+      <ul>
+        <li>Deletion requests are verified server-side using your authenticated JWT and current password.</li>
+        <li>The protected <strong>Super Admin</strong> account cannot be deleted.</li>
+        <li>The last ordinary <strong>Admin</strong> account cannot be deleted while the minimum-Admin security setting is enabled.</li>
+        <li>Users cannot delete any other user's account.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:labpurconnect@gmail.com">labpurconnect@gmail.com</a><br />Address: Chhotogoga, Labpur, Birbhum, West Bengal, India - 731303</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © 2026 Labpur Connect · <a href="./index.html">Home</a> · <a href="./privacy-policy.html">Privacy Policy</a> · <a href="./terms-of-use.html">Terms of Use</a>
+  </footer>
+</body>
+</html>
