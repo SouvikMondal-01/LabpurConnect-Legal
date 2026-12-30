@@ -9,7 +9,7 @@ Public static website hosting the approved legal documents for the **Labpur Conn
 - `index.html` — Landing page linking to all legal documents
 - `privacy-policy.html` — Privacy Policy
 - `terms-of-use.html` — Terms of Use
-- `account-deletion.html` — Account Deletion instructions (in-app flow pending backend deployment & testing, plus email request option)
+- `account-deletion.html` — Account Deletion instructions (active in-app deletion flow and manual email request option)
 - `styles.css` — Shared responsive stylesheet (supports light and dark system appearance)
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages
 
@@ -37,7 +37,7 @@ Public static website hosting the approved legal documents for the **Labpur Conn
 - Verify all three HTTPS URLs open cleanly on mobile and desktop.
 - Replace `[ACCOUNT_DELETION_URL_PLACEHOLDER]` inside the private app's `frontend/constants/legalContent.ts` and `docs/legal/privacy-policy.html` with the live Account Deletion URL.
 - Enter the live Privacy Policy URL and Account Deletion URL in Google Play Console.
-- Do **not** remove the *"Pending Backend Activation"* notice on `account-deletion.html` until Migration `0013` and the `delete-account` Edge Function are deployed and tested in Production.
+- In-app account deletion is active in Production (`delete-account` Edge Function deployed and verified). Keep `account-deletion.html`, `privacy-policy.html`, and `index.html` aligned with the live backend behavior.
 
 ## Contact
 
